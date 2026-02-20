@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Eco Green (Fresh) -->
+    <color name="primaryGreen">#4CAF50</color>
+    <color name="primaryLightGreen">#81C784</color>
+    <color name="primaryVeryLight">#E8F5E9</color>
+    <color name="dark_green">#2E7D32</color>
+
+    <!-- Accent -->
+    <color name="accentGreen">#66BB6A</color>
+    <color name="accent_green">#66BB6A</color>
+    <color name="accentYellow">#FFC107</color>
+    <color name="gold_button">#FFD700</color>
+
+    <!-- Status -->
+    <color name="statusFull">#E53935</color>
+    <color name="bin_full">#E53935</color>
+    <color name="statusEmpty">#43A047</color>
+    <color name="bin_empty">#43A047</color>
+    <color name="statusDamaged">#FB8C00</color>
+
+    <!-- UI Elements -->
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- Neutral -->
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#757575</color>
+    <color name="lightGray">#F5F5F5</color>
+    <color name="black">#000000</color>
+</resources>

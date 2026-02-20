@@ -1,0 +1,40 @@
+<resources>
+
+    <string name="app_name">TrashBin Tracker</string>
+
+    <!-- Navbar -->
+    <string name="menu_home">Home</string>
+    <string name="menu_scan">Scan QR</string>
+    <string name="menu_bin">Data Bin</string>
+    <string name="menu_log">Log Pickup</string>
+    <string name="menu_report">Report</string>
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_chat">Chat</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Scan QR Bin</string>
+    <string name="scan_button">Mulai Scan</string>
+
+    <!-- Bin -->
+    <string name="bin_lokasi">Lokasi Bin</string>
+    <string name="bin_tipe">Tipe Bin</string>
+    <string name="bin_status">Status</string>
+    <string name="bin_kapasitas">Kapasitas (%)</string>
+
+    <!-- Status -->
+    <string name="status_full">Penuh</string>
+    <string name="status_empty">Kosong</string>
+    <string name="status_damaged">Rusak</string>
+
+    <!-- Report -->
+    <string name="report_title">Laporan Kerusakan</string>
+    <string name="report_keterangan">Keterangan</string>
+    <string name="btn_kirim">Kirim Laporan</string>
+    <string name="label_bin_id">Bin ID</string>
+    <string name="label_recent_reports">Laporan Terbaru</string>
+
+    <!-- Chat -->
+    <string name="chat_hint">Tulis pesan...</string>
+    <string name="btn_send">Kirim</string>
+
+</resources>

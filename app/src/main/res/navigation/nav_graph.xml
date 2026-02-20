@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.rafael.trashbintracker.fragments.HomeFragment"
+        android:label="Dashboard Utama" />
+    <fragment
+        android:id="@+id/binListFragment"
+        android:name="com.rafael.trashbintracker.fragments.BinListFragment"
+        android:label="Data Bin" />
+    <fragment
+        android:id="@+id/reportFragment"
+        android:name="com.rafael.trashbintracker.fragments.ReportFragment"
+        android:label="Report Kerusakan" />
+    <fragment
+        android:id="@+id/pickupLogFragment"
+        android:name="com.rafael.trashbintracker.fragments.PickupLogFragment"
+        android:label="Log Pickup" />
+    <activity
+        android:id="@+id/scanActivity"
+        android:name="com.rafael.trashbintracker.activities.ScanActivity"
+        android:label="Scan QR Bin" />
+</navigation>
